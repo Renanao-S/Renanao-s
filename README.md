@@ -31,23 +31,6 @@ Aunque todavía estoy fortaleciendo mis conocimientos, me encanta aprender cosas
 
 ---
 
-## Mi actividad en GitHub
-
-<p align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=Renanao-S&show_icons=true&hide_border=true&bg_color=FFF9FC&title_color=D43171&icon_color=D43171&text_color=45415A&rank_icon=github" alt="Estadísticas de GitHub de Renata" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Renanao-S&layout=compact&hide_border=true&bg_color=FFF9FC&title_color=D43171&text_color=45415A" alt="Lenguajes más utilizados" />
-</p>
-
----
-
-## Mi actividad de contribuciones
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/D43171/Renanao-S" alt="Gráfico de contribuciones de Renata en GitHub" width="100%" />
-</p>
-
----
-
 <p align="center">
   <sub>Gracias por visitar mi perfil ♡</sub>
 </p>
